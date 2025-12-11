@@ -6,6 +6,7 @@
 
 @section('content')
 
+<div class="contain">
     <div class="panel panel-lg panel-1"></div>
         <div class="card-img img-1">
         <img src="{{ asset('images/itsoctamfair.jpg') }}" alt="program pubmat" class="pubmats1">
@@ -29,5 +30,6 @@
           </div>
 
     </div>
+</div>
 
 @endsection    
