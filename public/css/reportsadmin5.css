@@ -1,0 +1,160 @@
+.title3 {
+  font-size: 40px;
+  font-family: 'Fugaz One';
+  color: #fff;
+}
+
+.contain{
+    display: flex;
+    flex-direction: column;
+}
+.row{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.mainbox {
+  opacity: .5;
+  border-radius: 20px;
+  top: 500px;
+  z-index: 0;
+  opacity: 1;
+  padding:auto 30px;
+}
+
+.box-1 {
+  width: 20%;
+  height: 8%;
+  z-index: 0;
+  opacity: 1;
+  background: rgba(16,25,63,.95);
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.box-1 p{
+  position: relative;
+  color: #fff;
+  left: 1%;
+  bottom: 8%;
+  text-align: center;
+  font-size: large;
+  font-family: "Fugaz One", sans-serif;
+}
+
+.box-1 {
+    cursor: pointer;
+    transition: 0.3s;
+}
+.box-1:hover {
+    background-color:#b5cce7;
+}
+
+.box-2 {
+  width: 20%;
+  height: 8%;
+  z-index: 0;
+  opacity: 1;
+  background: rgba(16,25,63,.95);
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.box-2 p{
+  position: relative;
+  color: #fff;
+  left: 1%;
+  bottom: 8%;
+  text-align: center;
+  font-size: large;
+  font-family: "Fugaz One", sans-serif;
+}
+
+.box-2 {
+    cursor: pointer;
+    transition: 0.3s;
+}
+.box-2:hover {
+    background-color:#b5cce7;
+}
+
+.box-3 {
+  width: 20%;
+  height: 8%;
+  z-index: 0;
+  opacity: 1;
+  background: rgba(16,25,63,.95);
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.box-3 p{
+  position: relative;
+  color: #fff;
+  left: 1%;
+  bottom: 8%;
+  text-align: center;
+  font-size: large;
+  font-family: "Fugaz One", sans-serif;
+}
+
+.box-3 {
+    cursor: pointer;
+    transition: 0.3s;
+}
+.box-3:hover {
+    background-color:#b5cce7;
+}
+
+.longbox {
+  opacity: .5;
+  border-radius: 15px;
+  z-index: 0;
+  opacity: 1;
+  padding: 10px 50px;
+  margin-top: 30px;
+}
+ 
+.longbox-1 {
+  width: 20%;
+  height: 10%;
+  opacity: 1;
+  background: rgba(16,25,63,.95);
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+}
+
+.longbox-1 p{
+  
+  color: #fff;
+
+  text-align: center;
+  font-size: large;
+  font-family: "Fugaz One", sans-serif;
+}
+
+.tile-yr{
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  padding:2em 10em;
+  border-radius: 30px;
+  box-shadow: 0 4px 4px rgb(0, 0, 0);
+}
+
+#tile-num{
+  font-size: 50px;
+  font-family: 'Fugaz One';
+  color: #000;
+  margin:0;
+}
+
+#tile-let{
+  font-size: 30px;
+  font-family: 'Fugaz One';
+  color: #000;
+  margin:0;
+}

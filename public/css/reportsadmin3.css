@@ -1,0 +1,198 @@
+
+
+.title3 {
+  font-size: 40px;
+  font-family: 'Fugaz One';
+  color: #fff;
+}
+
+.contain{
+    display: flex;
+    flex-direction: column;
+}
+.row{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.mainbox {
+  opacity: .5;
+  border-radius: 20px;
+  top: 500px;
+  z-index: 0;
+  opacity: 1;
+  padding:auto 30px;
+}
+
+.box-1 {
+  width: 20%;
+  height: 8%;
+  z-index: 0;
+  opacity: 1;
+  background: rgba(16,25,63,.95);
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.box-1 p{
+  position: relative;
+  color: #fff;
+  left: 1%;
+  bottom: 8%;
+  text-align: center;
+  font-size: large;
+  font-family: "Fugaz One", sans-serif;
+}
+
+.box-1 {
+    cursor: pointer;
+    transition: 0.3s;
+}
+.box-1:hover {
+    background-color:#b5cce7;
+}
+
+.box-2 {
+  width: 20%;
+  height: 8%;
+  z-index: 0;
+  opacity: 1;
+  background: rgba(16,25,63,.95);
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.box-2 p{
+  position: relative;
+  color: #fff;
+  left: 1%;
+  bottom: 8%;
+  text-align: center;
+  font-size: large;
+  font-family: "Fugaz One", sans-serif;
+}
+
+.box-2 {
+    cursor: pointer;
+    transition: 0.3s;
+}
+.box-2:hover {
+    background-color:#b5cce7;
+}
+
+.box-3 {
+  width: 20%;
+  height: 8%;
+  z-index: 0;
+  opacity: 1;
+  background: rgba(16,25,63,.95);
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.box-3 p{
+  position: relative;
+  color: #fff;
+  left: 1%;
+  bottom: 8%;
+  text-align: center;
+  font-size: large;
+  font-family: "Fugaz One", sans-serif;
+}
+
+.box-3 {
+    cursor: pointer;
+    transition: 0.3s;
+}
+.box-3:hover {
+    background-color:#b5cce7;
+}
+
+.longbox {
+  opacity: .5;
+  border-radius: 25px;
+  z-index: 0;
+  opacity: 1;
+  padding: 10px 50px;
+  margin-top: 30px;
+}
+ 
+.longbox-1 {
+  width: 45%;
+  height: 10%;
+  opacity: 1;
+  background: rgba(16,25,63,.95);
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+}
+
+.longbox-1 p{
+  
+  color: #fff;
+
+  text-align: center;
+  font-size: large;
+  font-family: "Fugaz One", sans-serif;
+}
+
+.userbox{
+ background: #7B8BB8;
+ padding:50px;
+ margin-top: 50px;
+ color:#fff;
+ border-radius: 20px;
+ width: 100%;
+}
+
+.userbox-row1{
+    display: flex;
+    gap:400px;
+    justify-content: center;
+    align-items: center;
+}
+
+.userbox-row2{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    max-height: 15rem;
+    overflow-y: auto;
+}
+
+.userbox-row2::-webkit-scrollbar {
+    width: 8px;
+}
+.userbox-row2::-webkit-scrollbar-thumb {
+    border-radius: 6px;
+    background: #A0A5B9;
+}
+
+#RA-USERBOX-HEAD{
+    font-family: "Fugaz One", sans-serif;
+}
+#RA-USERBOX-TOTAL{
+    font-family: "Fugaz One", sans-serif;
+    background: #10193F;
+    padding:20px;
+    border-radius: 30px;
+}
+
+.user{
+    display: flex;
+    font-family: "Fugaz One", sans-serif;
+    align-items: center;
+    gap: 20%;
+}
+
+
+.sidebar.collapsed ~ .title3,
+.sidebar.collapsed ~ .longbox,
+.sidebar.collapsed ~ .mainbox{
+  transform: translateX(-150px);
+  transition: transform 0.3s ease;
+}
+
+

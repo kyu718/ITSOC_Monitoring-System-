@@ -1,0 +1,208 @@
+/* Reset */
+body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Fugaz One', sans-serif;
+}
+/* Full-screen background */
+.bg1 {
+  background-image: url('/images/BG1.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.outer_box {
+  background-color: rgba(255, 255, 255, 0.036);
+  backdrop-filter: blur(10px);
+  padding: 10px;
+  border-radius: 40px;
+  width: 25%;
+  height: 89%;
+  border: 2px solid rgba(255, 255, 255, 0.061);
+  display: flex;
+  animation: fadeInBox 2.0s ease-out;
+  box-shadow: #6f6d6d;
+}
+
+
+/* Frosted glass box */
+.translucent-box {
+  background-color: rgba(255, 255, 255, 0.083);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding-top: 15px;
+  padding-bottom: 5px;
+  border-radius: 30px;
+  width: 25vw;
+  height: 96%;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.119);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeInBox 2.0s ease-out;
+}
+
+/* Logo */
+.logo {
+  width: 14vw;  /* smaller */
+  height: 30vh;
+  margin-top: -10px;
+  margin-bottom: 5px;
+}
+
+/* Text styling */
+h1 {
+  color: #ffffff;
+  margin-top: -15px;
+  margin-bottom: 45px;
+  font-size: 30px;
+  text-align: center;
+}
+
+h3 {
+  color: #ffffff;
+  margin-top: -15px;
+  margin-bottom: 25px;
+  text-align: center;
+  font-size: 13px;
+  font-style: normal;
+}
+
+.parag {
+  color: #ffffff;
+  margin-top: -15px;
+  margin-bottom: 45px;
+  font-size: 10px;
+  text-align: center;
+  font-family: "Rubik", sans-serif;
+}
+
+#blk {
+    text-shadow: 2px 3px 4px rgb(27, 27, 27);
+}
+
+/* Animations */
+@keyframes fadeInBg {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInBox {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+.login-container,
+.register-container,
+.profile-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(168, 73, 73, 0.08);
+  background-color: rgba(230, 225, 225, 0.281);
+}
+ 
+.login-form .form-group,
+.register-form .form-group,
+.profile-form .form-group {
+  margin-bottom: 20px;
+}
+ 
+.login-form label,
+.register-form label,
+.profile-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #ffffff;
+}
+ 
+.login-form input,
+.register-form input,
+.profile-form input,
+.profile-form textarea {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.082);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  width: 22vw;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.036); 
+  font-size: 12px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.input-box::placeholder{
+  color: #ffffff;
+  opacity: 50;
+}
+ 
+.login-button,
+.register-button,
+.save-btn {
+  color: white;
+  border-radius: 8px;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  background-color: rgba(238, 237, 237, 0.372);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.068);
+  width: 13vw;
+  padding: 10px 12px;
+  margin-bottom: 50px;
+  margin-top: 5px;
+}
+ 
+.login-button:hover,
+.register-button:hover,
+.save-btn:hover {
+  background-color: #e2e2e2;
+  transform: scale(1.03);
+}
+
+.back-button,
+.register-button,
+.save-btn {
+  color: white;
+  border-radius: 6px;
+  font-weight: 700;
+  text-align:center;
+  text-decoration: none;
+  background-color: rgb(112, 112, 112);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgb(112, 112, 112);
+  width: 4vw;
+  padding: 4px 6px;
+  margin-bottom: 10px;
+  margin-top: 25px;
+  font-size: 10px;
+}
+
+.back-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -25px;
+}
+  
+.back-button:hover,
+.register-button:hover,
+.save-btn:hover {
+  background-color: rgb(171, 171, 171);
+  transform: scale(1.03);
+}
+
+

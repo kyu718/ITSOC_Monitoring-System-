@@ -1,0 +1,430 @@
+body{
+  margin:0;
+  padding:0;
+  height:100%;
+  background-image: url('/images/BG3.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+ 
+.dashboard{
+  display: flex;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+.main-content{
+    flex: 1; /* automatically fills remaining space */
+  padding: 20px;
+  margin-left: 400px;
+  transition: all 0.3s ease;
+}
+ 
+/* SIDEBAR */
+.sidebar {
+  position: absolute;
+  width: 300px;
+  height: 90vh;
+  left: 3%;
+  top: 5%;
+  background: rgba(249, 249, 249, 0.95);
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+  border-radius: 33px;
+}
+ 
+/* LOGO */
+.logo {
+  width: 92px;
+  height: 96px;
+  left: 5%;
+  top: 1%;
+  background: url('/images/logo.png') no-repeat center;
+  background-size: contain;
+  filter: drop-shadow(0 4px 4px rgba(0,0,0,.25));
+}
+ 
+/* TITLES */
+.title {
+  font-family: 'Fugaz One';
+  font-weight: 400;
+  text-align: center;
+  text-shadow: 0 4px 4px rgba(0,0,0,.25);
+}
+ 
+.trackit {
+  font-size: 20px;
+  color: #173B7C;
+}
+
+.sidebarheader{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 0.5vw;
+}
+ 
+.dashboard-title {
+  width: 437px;
+  top: 4%;
+  left: 22%;
+  font-size: 50px;
+  color: #fff;
+}
+ 
+/* PROFILE */
+.profile-box {
+  position:absolute;
+  width: 240px;
+  height: 65px;
+  left: 9.5%;
+  top: 19%;
+  border: 2px solid #173B7C;
+  border-radius: 20px;
+}
+ 
+.profile-img {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  left: 15%;
+  top: 20.5%;
+  background:  url('/images/pfp1.png') no-repeat center;
+  background-size: cover;
+  border-radius: 50%;
+  border: 1px solid rgba(154, 149, 149, 0.667);
+}
+ 
+.profile-name,
+.profile-id {
+  position: absolute;
+  width: 160px;
+  left: 238px;
+  text-align: center;
+  font-family: 'Encode Sans Semi Condensed';
+  color: #173B7C;
+}
+ 
+.profile-name {
+  top: 22%;
+  left: 31%;
+  font-size: 12px;
+  font-family: 'Freeman';
+}
+ 
+.profile-id {
+  top: 25%;
+  left: 30%;
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-decoration: underline;
+}
+ 
+/* NAV BUTTONS */
+.nav-btn {
+  position: absolute;
+  width: 240px;
+  height: 45px;;
+  background: rgba(26,66,138,.9);
+  border-radius: 10px;
+  box-shadow: 0 4px 4px rgba(0,0,0,.25);
+  font-family: 'Encode Sans Semi Condensed';
+  font-size: 16px;
+  font-weight: 700;
+  text-align:center;
+  letter-spacing: .1em;
+  color: #fff;
+  line-height: 45px;
+  cursor: pointer;
+  padding:5px;
+}
+ 
+.nav-dashboard { top: 35%; left: 10.5%; }
+.nav-submit    { top: 45%; left: 10.5%; }
+.nav-calendar  { top: 55%; left: 10.5%; }
+.nav-reports   { top: 65%; left: 10.5%; }
+.nav-settings  { top: 75%; left: 10.5%; }
+ 
+/* LOGOUT */
+.logout-btn {
+  font-family: "Encode Sans Semi Condensed", sans-serif;
+  position: absolute;
+  width: 98px;
+  height: 27px;
+  left: 34%;
+  top: 88%;
+  background: #22206A;
+  border-radius: 20px;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 27px;
+  cursor: pointer;
+}
+
+.sidebar {
+  transition: width 0.4s ease-in-out, opacity 0.4s ease-in-out;
+  overflow: hidden;
+}
+
+.sidebar.collapsed {
+  width: 8%;
+}
+
+.sidebar.expand {
+  width: 8%;
+}
+
+.sidebar.collapsed .trackit,
+.sidebar.collapsed .profile-name,
+.sidebar.collapsed .profile-id,
+.sidebar.collapsed .nav-btn.text,
+.sidebar.collapsed .navhome-label,
+.sidebar.collapsed .navsub-label,
+.sidebar.collapsed .navcal-label,
+.sidebar.collapsed .navrep-label,
+.sidebar.collapsed .navset-label{
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+
+.sidebar.collapsed .logo {
+  left: 12%;
+}
+
+.sidebar.collapsed .profile-box {
+  left: 21%;
+  width: 65px;
+}
+
+.sidebar.collapsed .profile-img {
+  left: 28%;
+}
+
+.sidebar.collapsed .profile-img {
+  left: 28%;
+}
+
+.sidebar.collapsed .home-img {
+  left: 32%;
+}
+
+.sidebar.collapsed .upload-img {
+  left: 32%;
+}
+
+.sidebar.collapsed .calendar-img {
+  left: 31%;
+}
+
+.sidebar.collapsed .reports-img {
+  left: 30%;
+}
+
+.sidebar.collapsed .settings-img {
+  left: 28%;
+}
+
+.sidebar.collapsed .nav-calendar {
+  left: 21%;
+  width: 65px;
+}
+
+.sidebar.collapsed .nav-dashboard {
+  left: 21%;
+  width: 65px;
+}
+
+.sidebar.collapsed .nav-reports {
+  left: 21%;
+  width: 65px;
+}
+
+.sidebar.collapsed .nav-settings {
+  left: 21%;
+  width: 65px;
+}
+
+.sidebar.collapsed .nav-submit {
+  left: 21%;
+  width: 65px;
+}
+
+.sidebar.collapsed .logout-btn {
+  width: 65px;
+  left: 20%;
+}
+
+/* Panels adjust when sidebar collapses */
+.sidebar.collapsed ~ .dashboard-title,
+.sidebar.collapsed ~ .panel-sm,
+.sidebar.collapsed ~ .events-scroll,
+.sidebar.collapsed ~ .panel,
+.sidebar.collapsed ~ .section-title, 
+.sidebar.collapsed ~ .card-img{
+  transform: translateX(-150px);
+  transition: transform 0.3s ease;
+}
+
+.sidebar.collapsed ~ .main-content {
+  margin-left: 250px; /* collapsed sidebar width */
+}
+
+.nav-dashboard { top: 35%; left: 10.5%; }
+.nav-submit    { top: 45%; left: 10.5%; }
+.nav-calendar  { top: 55%; left: 10.5%; }
+.nav-reports   { top: 65%; left: 10.5%; }
+.nav-settings  { top: 75%; left: 10.5%; }
+
+.home-img {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left: 17%;
+  background:  url('/images/HOME.png') no-repeat center;
+  background-size: cover;
+  z-index: 10;
+}
+
+.upload-img {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left: 17%;
+  background:  url('/images/UPLOAD.png') no-repeat center;
+  background-size: cover;
+  z-index: 10;
+}
+
+ .calendar-img {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left: 17%;
+  background:  url('/images/SCHEDULE.png') no-repeat center;
+  background-size: cover;
+  z-index: 10;
+}
+
+.reports-img {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  left: 17%;
+  background:  url('/images/RA.png') no-repeat center;
+  background-size: cover;
+  z-index:10;
+}
+
+.settings-img {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  left: 16%;
+  background:  url('/images/SETTING.png') no-repeat center;
+  background-size: cover;
+  z-index: 10;
+}
+
+.navhome-label{
+  font-family: 'Encode Sans Semi Condensed';
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: .1em;
+  color: #fff;
+  line-height: 45px;
+  cursor: pointer;
+  z-index: 10;
+  position: absolute;
+  width: 160px;
+  left: 22%;
+
+  text-align: center;
+}
+
+.navsub-label{
+  font-family: 'Encode Sans Semi Condensed';
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: .1em;
+  color: #fff;
+  line-height: 45px;
+  cursor: pointer;
+  z-index: 10;
+  position: absolute;
+  width: 160px;
+  left: 22%;
+  text-align: center;
+}
+
+.navcal-label{
+  font-family: 'Encode Sans Semi Condensed';
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: .1em;
+  color: #fff;
+  line-height: 45px;
+  cursor: pointer;
+  z-index: 10;
+  position: absolute;
+  width: 160px;
+  left: 22%;
+  text-align: center;
+}
+
+.navrep-label{
+  font-family: 'Encode Sans Semi Condensed';
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: .1em;
+  color: #fff;
+  line-height: 45px;
+  cursor: pointer;
+  z-index: 10;
+  position: absolute;
+  width: 160px;
+  left: 22%;
+  text-align: center;
+}
+
+.navset-label{
+  font-family: 'Encode Sans Semi Condensed';
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: .1em;
+  color: #fff;
+  line-height: 45px;
+  cursor: pointer;
+  z-index: 10;
+  position: absolute;
+  width: 160px;
+  left: 22%;
+  text-align: center;
+}
+
+.main-footer {
+  width: 100%;
+  background: linear-gradient(90deg, #3d5afe, #6d7cff, #90a4ff);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px; /* optional spacing before footer */
+}
+
+.main-footer h3 {
+  margin: 0;
+  font-family: 'Fugaz One';
+}
+
+.main-footer p {
+  margin: 3px 0 0 0;
+  font-size: 12px;
+  font-family: 'Encode Sans Semi Condensed';
+}
