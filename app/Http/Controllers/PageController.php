@@ -35,9 +35,21 @@ class PageController extends Controller
     {
         return view('dashboard');
     }
+    public function dashstudent()
+    {
+        return view('dashstudent');
+    }
      public function announcements()
     {
+        return view('announcements_studs');
+    }
+     public function announcements_studs()
+    {
         return view('announcements');
+    }
+     public function announcepost_students()
+    {
+        return view('announcepost_students');
     }
      public function announcepost()
     {
@@ -46,6 +58,10 @@ class PageController extends Controller
     public function reportsadmin()
     {
         return view('reportsadmin');
+    }
+    public function reportstudents()
+    {
+        return view('reportstudents');
     }
     public function reportsadmin1()
     {
@@ -80,12 +96,28 @@ class PageController extends Controller
     {
         return view('reportsadmin8');
     }
+     public function reportsstudents8()
+    {
+        return view('reportsstudents8');
+    }
     public function settingsadminmain()
+    {
+        return view('settingstudentsmain');
+    }
+    public function settingstudentsmain()
     {
         return view('settingsadminmain');
     }
     public function settingsadmin1()
     {
         return view('settingsadmin1');
+    }
+    public function settingstudent1()
+    {
+        return view('settingstudent1');
+    }
+    public function submissionadmin1()
+    {
+        return view('submissionadmin1');
     }
 }

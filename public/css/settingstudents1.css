@@ -1,0 +1,30 @@
+.title3 {
+  font-size: 40px;
+  font-family: 'Fugaz One';
+  color: #fff;
+}
+
+.row{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.card{
+    background-color:#35518B #83B2F3;
+    font-family: 'Fugaz One';
+    color:#fff;
+    height:25em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10em 6em;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.pmform{
+    display: flex;
+    flex-direction: column;
+}

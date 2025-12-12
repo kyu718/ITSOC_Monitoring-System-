@@ -28,48 +28,47 @@
     <div class="profile-name">Ansherina Mycel Balmes</div>
     <div class="profile-id">IT2023123789</div>
  
-    <div class="nav-btn nav-dashboard"></div>
-    <div class="navhome-label"> Dashboard </div>
-    <div class="home-img"></div>
+    <div class="nav-btn nav-dashboard" onclick="location.href='{{ url('dashboard') }}'"></div>
+    <div class="navhome-label"onclick="location.href='{{ url('dashboard') }}'"> Dashboard </div>
+    <div class="home-img"onclick="location.href='{{ url('dashboard') }}'"></div>
 
-    <div class="nav-btn nav-submit"></div>
-    <div class="navsub-label"> Submission </div>
-    <div class="upload-img"></div>
+    <div class="nav-btn nav-submit"onclick="location.href='{{ url('submissionadmin1') }}'"></div>
+    <div class="navsub-label"onclick="location.href='{{ url('submissionadmin1') }}'"> Submission </div>
+    <div class="upload-img"onclick="location.href='{{ url('submissionadmin1') }}'"></div>
 
     <div class="nav-btn nav-calendar"></div>
     <div class="navcal-label"> Calendar </div>
     <div class="calendar-img"></div>
 
-    <div class="nav-btn nav-reports"></div>
-    <div class="navrep-label"> Reports </div>
-    <div class="reports-img"></div>
+    <div class="nav-btn nav-reports" onclick="location.href='{{ url('reportsadmin') }}'"></div>
+    <div class="navrep-label" onclick="location.href='{{ url('reportsadmin') }}'"> Reports </div>
+    <div class="reports-img" onclick="location.href='{{ url('reportsadmin') }}'"></div>
 
-    <div class="nav-btn nav-settings"></div>
-    <div class="navset-label"> Settings </div>
-    <div class="settings-img"></div>
+    <div class="nav-btn nav-settings" onclick="location.href='{{ url('settingsadminmain') }}'"></div>
+    <div class="navset-label" onclick="location.href='{{ url('settingsadminmain') }}'"> Settings </div>
+    <div class="settings-img" onclick="location.href='{{ url('settingsadminmain') }}'"></div>
  
-    <div class="logout-btn">LOG OUT</div>
+    <div class="logout-btn" onclick="location.href='{{ url('login') }}'">LOG OUT</div>
     </div>
 
-  <div class="panel panel-lg panel-1" onclick="goToPage()">
+  <div class="panel panel-lg panel-1" onclick="location.href='{{ url('reportsadmin3') }}'">
       <p>TamFair<br>2025</p>
     </div>
-    <div class="panel panel-lg panel-2" onclick="goToPage()">
+    <div class="panel panel-lg panel-2" onclick="location.href='{{ url('images/ITGA.jpg') }}'">
       <p>Alt + To + Connect</p>
     </div>
-    <div class="panel panel-lg panel-3" onclick="goToPage()">
+    <div class="panel panel-lg panel-3" onclick="location.href='{{ url('images/ITSalubong.jpg') }}'">
       <p>TAMSalubong<br>2025</p>
     </div>
-     <div class="panel panel-lg panel-4" onclick="goToPage()">
-      <p>Cyberminds &<br>Virtual World</p>
+     <div class="panel panel-lg panel-4" onclick="location.href='{{ url('images/ITMLTRNMT.jpg') }}'">
+      <p>Mobile Legends<br>Tournament</p>
     </div>
-    <div class="panel panel-lg panel-5" onclick="goToPage()">
-      <p>Capstone<br>Showcase 2025</p>
+    <div class="panel panel-lg panel-5" onclick="location.href='{{ url('images/ITAPPDAY.jpg') }}'">
+      <p>IT Faculty<br>Appreciation Day </p>
     </div>
-    <div class="panel panel-lg panel-6" onclick="goToPage()">
-      <p>Re-Gadget<br>2025</p>
+    <div class="panel panel-lg panel-6" onclick="location.href='{{ url('images/ITUnite.jpg') }}'">
+      <p>ITams Unite</p>
     </div>
-
 
    <div class="longbox longbox-lg longbox-1">
       <p>ITSOC EVENTS S.Y 2024-2025</p>

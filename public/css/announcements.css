@@ -1,54 +1,86 @@
 
  
+.contain{
+    display: flex;
+    flex-direction: column;
+}
+
+
 .dashboard{
   transform-origin: top center;
   scale: calc(100vw / 1728);
 }
 
 .logo {
-  position: absolute;
   width: 92px;
   height: 96px;
-  left: 5%;
-  top: 1%;
   background: url('/images/logo.png') no-repeat center;
   background-size: contain;
   filter: drop-shadow(0 4px 4px rgba(0,0,0,.25));
 }
  
 .title {
-  position: absolute;
   font-family: 'Fugaz One';
   font-weight: 400;
   text-align: center;
   text-shadow: 0 4px 4px rgba(0,0,0,.25);
 }
- 
+
+.img-1{
+  width: 260px;
+  height: 325px;
+}
+
+.row{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+} 
+
+.title3 {
+  font-size: 40px;
+  font-family: 'Fugaz One';
+  color: #fff;
+}
  
 .panel {
-  position: fixed;
+
   background: rgba(16,25,63,.95);
-  opacity: .5;
+  opacity: 1;
   border-radius: 33px;
   box-shadow: 0 4px 4px rgba(0,0,0,.25);
   top: 500px;
   z-index: 0;
+  padding: 1em;
+  display: flex;
+}
+
+.divimg{
+  width:50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.holder{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 50%;
+  height:100%;
+  text-align:center;
+  padding:50px;
+  gap:20px;
 }
  
 .panel-1 {
-  width: 68%;
-  height: 78%;
-  top: 17%;
-  left: 28%;
+  height: 70%;
   z-index: 0;
-  position: absolute;
+
 }
 
 .card-img {
-  position: absolute;
-  width: 260px;
-  height: 325px;
-  border-radius: 20px;
   object-fit: cover;
   z-index: 10;
 }
@@ -70,27 +102,23 @@
 }
 
 .pubmats1{
-  width: 150%;
-  height: 135%;
-  z-index: 5;
-  margin-top: 51%;
-  margin-left: -110%;
+  width: 80%;
+  height: 70%;
   border-radius: 8%;
   z-index: 10;
-  position: absolute;
   opacity: 10;
 }
 
 .altcnct{
-  margin-top: 6vh;
-  margin-left: 162%;
   font-size: 30px;
   color: #fff;
   z-index: 10;
   opacity: 10;
-  position: relative;
-  width: 100%;
   font-family: "Freeman", sans-serif;
+}
+
+.altcnct{
+  margin:0;
 }
 
 
@@ -108,8 +136,6 @@
 }
 
 textarea {
-    width: 120%;
-    height: 195%;
     padding: 15px;
     border-radius: 10px;
     border: none;
@@ -117,11 +143,10 @@ textarea {
     font-size: 16px;
     z-index: 10;
     opacity: 10;
-    position: absolute;
     color: #ffffff;
-    margin-top: 50%;
-    margin-left: 47%;
     background-color: rgb(111, 129, 177);
+    width: 100%;
+    height: 10em;
 }
 
 #announcementInput::placeholder {
@@ -130,12 +155,9 @@ textarea {
 }
 
 .buttons {
-    margin-top: 115%;
-    margin-left:188%;
-    position: absolute;
     z-index: 10;
     display: flex;
-    justify-content: flex-start; 
+    justify-content:center; 
     gap: 15px;
     z-index: 10;
 }
@@ -157,22 +179,26 @@ button:hover{
 }
 
 .logo2 {
-  position: absolute;
-  width: 62px;
-  height: 66px;
-  left: 202%;
-  top: 75vh;
-  background: url('/images/logo.png') no-repeat center;
+  background: no-repeat center;
   background-size: contain;
   filter: drop-shadow(0 4px 4px rgba(0,0,0,.25));
   z-index: 10;
+}
+
+.alties{
+  display:flex;
+  justify-content: center;
+}
+
+#downlogo{
+  width: 62px;
+  height: 66px;
 }
 
 .back-button{
   color: white;
   border-radius: 6px;
   font-weight: 700;
-  text-align:center;
   text-decoration: none;
   background-color: rgb(112, 112, 112);
   backdrop-filter: blur(10px);
@@ -180,15 +206,13 @@ button:hover{
   border: 1px solid rgb(112, 112, 112);
   width: 4vw;
   padding: 4px 6px;
-  margin-left: 260%;
-  margin-top: 123%;
+
   font-size: 10px;
-  position: absolute;
+
 }
 
 .back-container {
     display: flex;
-    margin-top: -25px;
 }
   
 .back-button:hover{

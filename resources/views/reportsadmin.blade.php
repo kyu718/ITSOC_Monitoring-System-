@@ -28,36 +28,36 @@
     <div class="profile-name">Ansherina Mycel Balmes</div>
     <div class="profile-id">IT2023123789</div>
  
-    <div class="nav-btn nav-dashboard"></div>
-    <div class="navhome-label"> Dashboard </div>
-    <div class="home-img"></div>
+    <div class="nav-btn nav-dashboard" onclick="location.href='{{ url('dashboard') }}'"></div>
+    <div class="navhome-label" onclick="location.href='{{ url('dashboard') }}'"> Dashboard </div>
+    <div class="home-img" onclick="location.href='{{ url('dashboard') }}'"></div>
 
-    <div class="nav-btn nav-submit"></div>
-    <div class="navsub-label"> Submission </div>
-    <div class="upload-img"></div>
+    <div class="nav-btn nav-submit" onclick="location.href='{{ url('submission') }}'"></div>
+    <div class="navsub-label" onclick="location.href='{{ url('submission') }}'"> Submission </div>
+    <div class="upload-img" onclick="location.href='{{ url('submission') }}'"></div>
 
     <div class="nav-btn nav-calendar"></div>
     <div class="navcal-label"> Calendar </div>
     <div class="calendar-img"></div>
 
-    <div class="nav-btn nav-reports"></div>
-    <div class="navrep-label"> Reports </div>
-    <div class="reports-img"></div>
+    <div class="nav-btn nav-reports" onclick="location.href='{{ url('reportsadmin') }}'"></div>
+    <div class="navrep-label" onclick="location.href='{{ url('reportsadmin') }}'"> Reports </div>
+    <div class="reports-img" onclick="location.href='{{ url('reportsadmin') }}'"></div>
 
-    <div class="nav-btn nav-settings"></div>
-    <div class="navset-label"> Settings </div>
-    <div class="settings-img"></div>
+    <div class="nav-btn nav-settings" onclick="location.href='{{ url('settingsadminmain') }}'"></div>
+    <div class="navset-label" onclick="location.href='{{ url('settingsadminmain') }}'"> Settings </div>
+    <div class="settings-img" onclick="location.href='{{ url('settingsadminmain') }}'"></div>
  
-    <div class="logout-btn">LOG OUT</div>
+    <div class="logout-btn" onclick="location.href='{{ url('login') }}'">LOG OUT</div>
     </div>
 
-    <div class="panel panel-lg panel-1" onclick="goToPage()">
+    <div class="panel panel-lg panel-1" onclick="location.href='{{ url('reportsadmin2') }}'">
       <p>Event<br>Participation Rate</p>
     </div>
-    <div class="panel panel-lg panel-2" onclick="goToPage()">
+    <div class="panel panel-lg panel-2" onclick="location.href='{{ url('reportsadmin') }}'">
       <p>Attendance<br>Record</p>
     </div>
-    <div class="panel panel-lg panel-3" onclick="goToPage()">
+    <div class="panel panel-lg panel-3" onclick="location.href='{{ url('reportsadmin') }}'">
       <p>Feedback<br>Summary</p>
     </div>
 

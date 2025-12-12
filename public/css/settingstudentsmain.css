@@ -1,0 +1,66 @@
+.title3 {
+  font-size: 40px;
+  font-family: 'Fugaz One';
+  color: #fff;
+}
+
+.contain{
+    display: flex;
+    flex-direction: column;
+}
+.row{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.cards{
+    display: flex;
+    gap:7.5em;
+    justify-content: center;
+}
+
+.card1{
+    background:#69a1da;
+    font-family: 'Fugaz One';
+    color:#fff;
+    height:18em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 10em 6em;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.card1:hover{
+    transform: translateY(-10px);
+}
+
+.card1 h1{
+    margin:0;
+}
+
+.card2{
+    background:#69a1da;
+    font-family: 'Fugaz One';
+    color:#fff;
+    height:18em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 5em;
+    border-radius: 25px;
+    transition: 0.3s;
+    padding: 10em 6em;
+}
+
+.card2:hover{
+    transform: translateY(-10px);
+}
+
+.card2 h1{
+    margin:0;
+}
