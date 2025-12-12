@@ -10,21 +10,22 @@
     <div class="title3"><p>Reports & Analytics</p></div>
 
     <div class="row">
-        <div class="mainbox mainbox-lg box-1" onclick="goToPage()">
-        <p>Event Attendees Count</p>
-        </div>
-        <div class="mainbox mainbox-lg box-2" onclick="goToPage()">
-            <p>Attendance Record</p>
-        </div>
-        <div class="mainbox mainbox-lg box-3" onclick="goToPage()">
-            <p>Feedback Summary</p>
-        </div>  
+        <div class="mainbox mainbox-lg box-1" onclick="location.href='{{ url('reportsadmin') }}'">
+      <p>Event Participation Rate</p>
+    </div>
+    <div class="mainbox mainbox-lg box-2" onclick="location.href='{{ url('reportsadmin3') }}'">
+      <p>Attendance Record</p>
+    </div>
+    <div class="mainbox mainbox-lg box-3" onclick="location.href='{{ url('reportsadmin4') }}'">
+      <p>Feedback Summary</p>
+    </div>  
     </div>
 
     <div class="row">
        <div class="longbox longbox-lg longbox-1">
         <p>ITSOC EVENTS S.Y 2024-2025</p>
         </div> 
+    
     </div>
 
     <div class="row">

@@ -23,15 +23,15 @@
             <div class="profile-name">Ansherina Mycel Balmes</div>
             <div class="profile-id">IT2023123789</div>
         
-            <div class="nav-btn nav-dashboard">
-                <div class="home-img"></div>
-                <div class="navhome-label"> Dashboard </div>
+            <div class="nav-btn nav-dashboard" onclick="location.href='{{ url('dashboard') }}'">
+                <div class="home-img" onclick="location.href='{{ url('dashboard') }}'"></div>
+                <div class="navhome-label" onclick="location.href='{{ url('dashboard') }}'"> Dashboard </div>
             </div>
             
 
-            <div class="nav-btn nav-submit">
-                <div class="upload-img"></div>
-                <div class="navsub-label"> Submission </div>
+            <div class="nav-btn nav-submit" onclick="location.href='{{ url('submission') }}'">
+                <div class="upload-img" onclick="location.href='{{ url('submission') }}'"></div>
+                <div class="navsub-label" onclick="location.href='{{ url('submission') }}'"> Submission </div>
             </div>
             
             <div class="nav-btn nav-calendar">
@@ -39,18 +39,18 @@
                 <div class="navcal-label"> Calendar </div>
             </div>
         
-            <div class="nav-btn nav-reports">
-                <div class="reports-img"></div>
-                <div class="navrep-label"> Reports </div>
+            <div class="nav-btn nav-reports" onclick="location.href='{{ url('reportsadmin') }}'">
+                <div class="reports-img" onclick="location.href='{{ url('reportsadmin') }}'"></div>
+                <div class="navrep-label" onclick="location.href='{{ url('reportsadmin') }}'"> Reports </div>
             </div>
             
 
-            <div class="nav-btn nav-settings">
-                <div class="settings-img"></div>
-                <div class="navset-label"> Settings </div>
+            <div class="nav-btn nav-settings"  onclick="location.href='{{ url('settingsadminmain') }}'">
+                <div class="settings-img" onclick="location.href='{{ url('settingsadminmain') }}'"></div>
+                <div class="navset-label" onclick="location.href='{{ url('settingsadminmain') }}'"> Settings </div>
             </div>
             
-            <div class="logout-btn">LOG OUT</div>
+            <div class="logout-btn" onclick="location.href='{{ url('login') }}'">LOG OUT</div>
     </div>
     <div class="main-content">
         @yield('content')

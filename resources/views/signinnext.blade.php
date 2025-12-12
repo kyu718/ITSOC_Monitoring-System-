@@ -20,7 +20,7 @@
             <img src="{{ asset('images/logo.png') }}" alt="Track.IT Logo" class="logo">
             <h1 id=blk>Track.IT</h1>
 
-            <form method="POST" action="{{ route('register.step2') }}">
+            <form method="POST" action="{{ route('register') }}">
     @csrf
  
         <div class="form-group">
